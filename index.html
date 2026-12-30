@@ -2,24 +2,77 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Transfer Proofs | Hanul Services</title>
+<meta name="description" content="Records of transfers handled by Hanul Services.">
 <meta name="robots" content="noindex">
-<title>Proof of Transfers | Hanul Services</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://proofs.hanulservices.com/">
+<meta name="theme-color" content="#27a9e1">
+<meta property="og:type" content="website"><meta property="og:title" content="Transfer Proofs | Hanul Services"><meta property="og:description" content="Records of transfers handled by Hanul Services."><meta property="og:url" content="https://proofs.hanulservices.com/">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;padding:16px;background:#f1f2f2;color:#231f20;font-family:Poppins,sans-serif}
-main{max-width:900px;margin:0 auto}
-h1{font-size:24px;text-align:center}
-p{text-align:center}
-a{color:#1d75bd}
-iframe{display:block;width:100%;height:75vh;border:1px solid #c7eafb;border-radius:16px;background:#fff}
-</style>
+:root{--sky:#27a9e1;--blue:#1d75bd;--pale:#c7eafb;--bg:#f1f2f2;--ink:#1c1c1c;--body:#231f20;--mute:#58595b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--body);font:400 16px/1.4 Poppins,system-ui,sans-serif;padding-bottom:76px}
+a{color:var(--blue);text-decoration:none}[hidden]{display:none!important}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:920px;margin:0 auto;padding-left:16px;padding-right:16px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--pale)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+header b{color:var(--blue);font-weight:700}header nav{display:none;gap:20px;font-size:14px;font-weight:500}
+main{animation:in .4s ease-out}@keyframes in{from{opacity:0}}
+h1{margin:22px 0 4px;font-size:clamp(28px,7vw,42px);font-weight:700;line-height:1.15;color:var(--ink)}
+h2{margin:30px 0 10px;font-size:22px;font-weight:600;color:var(--sky);line-height:1.25}
+h3{margin:0;font-size:16px;font-weight:500;color:var(--ink)}
+.small{margin:4px 0;font-size:14px;color:var(--mute)}
+.card{background:#fff;border:1px solid var(--pale);border-radius:16px;padding:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--sky);color:#fff;border:1.5px solid var(--sky);border-radius:14px;padding:11px 20px;font:600 15px Poppins,sans-serif;cursor:pointer}
+.btn.o{background:#fff;color:var(--blue);border-color:var(--blue)}.row{display:flex;gap:10px;flex-wrap:wrap}
+details{background:#fff;border:1px solid var(--pale);border-radius:16px;padding:14px 16px;margin-top:8px}summary{cursor:pointer;font-weight:500;color:var(--ink)}
+.tabs{display:flex;background:#fff;border:1px solid var(--pale);border-radius:16px;padding:4px;gap:4px;margin:10px 0}
+.tabs button{flex:1;border:0;background:none;border-radius:12px;padding:9px 4px;font:500 14px Poppins,sans-serif;color:var(--mute);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--sky);color:#fff}
+input,select{width:100%;font:16px Poppins,sans-serif;padding:11px 14px;border:1px solid var(--pale);border-radius:14px;background:#fff;color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{font-size:13px;background:#fff;border:1px solid var(--pale);border-radius:99px;padding:4px 12px;color:var(--mute)}
+.notice{margin-top:14px;background:#fffbeb;border:1px solid #fcd34d;border-radius:14px;padding:10px 14px;font-size:14px;display:block;color:var(--body)}
+footer.wrap{padding-top:36px;padding-bottom:28px;text-align:center;font-size:13px;color:var(--mute)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-bottom:10px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--pale);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
+.dock a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0;font-size:11px;font-weight:500;color:var(--mute)}.dock a.on{color:var(--blue)}
+@media(min-width:760px){.dock{display:none}header nav{display:flex}body{padding-bottom:0}}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){main{animation:none}html{scroll-behavior:auto}}
+
+.how{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:13px;margin-bottom:10px}.how div{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--blue)}
+.frame{position:relative;background:#fff;border:1px solid var(--pale);border-radius:16px;overflow:hidden}#wait{position:absolute;top:20px;left:0;right:0;text-align:center}iframe{position:relative;display:block;width:100%;height:65vh;border:0}
+.send{width:100%;position:sticky;bottom:72px}</style>
 </head>
 <body>
-<main>
-<h1>Proof of Transfers</h1>
-<iframe src="https://workdrive.zohoexternal.com/folder/l2coe941c5b5f220a4e4eb4e7fa18cbf7993e?toolbar=false&amp;layout=grid&amp;appearance=light&amp;themecolor=green" title="Proofs of Transactions" allowfullscreen></iframe>
-<p><a href="https://www.hanulservices.com/">Back to home</a></p>
+<header><div class="wrap"><a href="https://www.hanulservices.com/"><b>Hanul Services</b></a><nav><a href="https://www.hanulservices.com/">Home</a><a href="https://www.hanulservices.com/#services">Services</a><a href="https://track.hanulservices.com/">Track</a><a href="https://pay.hanulservices.com/">Pay</a><a href="https://help.hanulservices.com/">Chat</a></nav></div></header>
+<main class="wrap">
+<h1>Transfer proofs</h1><p class="small" id="rates"></p>
+<div class="how card"><div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Date</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h13l-4-4M17 17H4l4 4"/></svg><span>Amount</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Status</span></div></div>
+<div class="frame"><span id="wait">Loading…</span><iframe src="https://workdrive.zohoexternal.com/folder/l2coe941c5b5f220a4e4eb4e7fa18cbf7993e?toolbar=false&amp;layout=grid&amp;appearance=light&amp;themecolor=green" title="Transfer proofs" allowfullscreen onload="document.getElementById('wait').hidden=true"></iframe></div>
+<p class="small">Not loading? <a href="https://workdrive.zohoexternal.com/folder/l2coe941c5b5f220a4e4eb4e7fa18cbf7993e?toolbar=false&amp;layout=grid&amp;appearance=light&amp;themecolor=green" target="_blank" rel="noopener">Open the folder ›</a></p>
+<div class="notice"><b>Avoid scams.</b> Pay only through your personal Hanul payment link. If unsure, ask us first.</div>
+<p class="small">Want your record removed? <a href="mailto:admin@hanulservices.com">Email us</a>. Concern? <a href="https://help.hanulservices.com/">Report it</a>.</p>
+<a class="btn send" href="https://transfer.hanulservices.com/?service=krbt">Send money</a>
 </main>
+<footer class="wrap"><nav><a href="https://updates.hanulservices.com/">Updates</a><a href="https://proofs.hanulservices.com/">Transfer proofs</a><a href="https://www.hanulservices.com/terms">Terms</a><a href="https://www.hanulservices.com/privacy-policy">Privacy</a></nav>
+Daily, 8 AM to 10 PM (PHT) · <a href="mailto:admin@hanulservices.com">admin@hanulservices.com</a><br>&copy; 2026 Hanul Services</footer>
+<nav class="dock"><a href="https://www.hanulservices.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>Home</a><a href="https://www.hanulservices.com/#services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Services</a><a href="https://track.hanulservices.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Track</a><a href="https://pay.hanulservices.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v13H3zM3 10h18M7 15h3"/></svg>Pay</a><a href="https://help.hanulservices.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg>Chat</a></nav>
+<script>
+const RATES_URL='https://script.google.com/macros/s/AKfycby_5Qcag-wrqH01WglQfvwH4K9_0m1R2P-NkA1T2Eao3jQ4aEjKessitFGlbgdRCjYQGA/exec';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* clock shifted to Philippine time, so cutoffs are the same for every visitor */
+const phNow=()=>new Date(Date.now()+(new Date().getTimezoneOffset()+480)*60000);
+function nextCutoff(){const n=phNow(),c=new Date(n);c.setDate(n.getDate()+((2-n.getDay()+7)%7));c.setHours(12,0,0,0);if(n>=c)c.setDate(c.getDate()+7);return c}
+function countdown(){const ms=nextCutoff()-phNow(),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);return d?d+'d '+h+'h':h+'h '+Math.floor(ms%36e5/6e4)+'m'}
+const getRates=()=>fetch(RATES_URL+'?t='+Date.now()).then(r=>r.json());
+function tabs(id,fn){const t=$(id);t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...t.children].forEach(x=>x.setAttribute('aria-selected',x===b));fn(b.dataset.t)})}
+getRates().then(r=>$('#rates').textContent=[r.krw>0&&'1 KRW = '+r.krw+' PHP',r.thb>0&&'1 PHP = '+r.thb+' THB'].filter(Boolean).join(' · ')).catch(()=>{});
+</script>
 </body>
 </html>
+<!-- v1c -->
